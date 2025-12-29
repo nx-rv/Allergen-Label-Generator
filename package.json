@@ -1,0 +1,25 @@
+{
+  "name": "allergen-label-generator",
+  "version": "1.0.0",
+  "description": "Backend service to process recipes and generate allergen labels",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "allergen",
+    "recipe",
+    "food",
+    "label-generator"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
